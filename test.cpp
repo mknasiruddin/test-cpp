@@ -5,8 +5,7 @@ int main(){
     int a, b;
     cout<<"find the greater number";
     cout << "Enter two numbers: ";
-    
-    cin >> a >> b;
+
 
     if(a > b){
         cout << a << " is greater than " << b;
